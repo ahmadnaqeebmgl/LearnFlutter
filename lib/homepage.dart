@@ -8,7 +8,7 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Welcome to Flutter Dart"),
+        title: Text("Catalog App"),
       ),
         body: Center(
           child: Container(
@@ -19,7 +19,13 @@ class HomePage extends StatelessWidget {
           child: ListView(
             children: [
               DrawerHeader(
-                child: Text("Flutter Demo"),
+                child: Text("Flutter Demo",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 25,
+                  fontFamily: "Roboto"
+                ),
+                ),
                 decoration: BoxDecoration(
                   color: Colors.blue
                 ),
